@@ -1,5 +1,184 @@
 [
   {
+    "dedupeKey": "job:8a777ffb-40b3-4fd8-b6f5-95e7cfc5bc37",
+    "companyId": "company_5f3ed25a8fbe17e0ec38fb3fc85bf8e5",
+    "company": "Waymo",
+    "companyDomain": "waymo.com",
+    "role": "Research Scientist, World Action Model",
+    "applyUrl": "https://www.landed.jobs/jobs/8a777ffb-40b3-4fd8-b6f5-95e7cfc5bc37?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A8a777ffb-40b3-4fd8-b6f5-95e7cfc5bc37",
+    "location": "Mountain View, CA · San Francisco, CA",
+    "locations": [
+      "Mountain View, CA",
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "research_science",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "Pytorch",
+      "Tensorflow",
+      "distributed training"
+    ],
+    "posted": "2026-12-10T20:41:22.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "$126B valuation",
+      "Series D"
+    ]
+  },
+  {
+    "dedupeKey": "job:63ed8663-00ec-49c8-87e0-0f73d94ef57a",
+    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
+    "company": "OpenAI",
+    "companyDomain": "openai.com",
+    "role": "Research Lead, Jailbreak Robustness",
+    "applyUrl": "https://www.landed.jobs/jobs/63ed8663-00ec-49c8-87e0-0f73d94ef57a?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A63ed8663-00ec-49c8-87e0-0f73d94ef57a",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "staff",
+    "skills": [],
+    "posted": "2026-12-10T18:51:38.558Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$852B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:89158da7-fb01-483e-8579-614ccf8163aa",
+    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
+    "company": "OpenAI",
+    "companyDomain": "openai.com",
+    "role": "Applied Scientist, Life Sciences - Computational Biology",
+    "applyUrl": "https://www.landed.jobs/jobs/89158da7-fb01-483e-8579-614ccf8163aa?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A89158da7-fb01-483e-8579-614ccf8163aa",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "research_science",
+    "level": "",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-10T16:04:38.881Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$852B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:3b18dae7-1816-43d7-a1ac-b87d51a3899a",
+    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
+    "company": "OpenAI",
+    "companyDomain": "openai.com",
+    "role": "Applied Scientist, Life Sciences - Computational Chemistry",
+    "applyUrl": "https://www.landed.jobs/jobs/3b18dae7-1816-43d7-a1ac-b87d51a3899a?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A3b18dae7-1816-43d7-a1ac-b87d51a3899a",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "research_science",
+    "level": "",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-10T16:04:36.276Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$852B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:ea1f9325-b5f7-4ecb-aebb-a5a1a31f312b",
+    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
+    "company": "OpenAI",
+    "companyDomain": "openai.com",
+    "role": "Applied Scientist, Life Sciences - Microbiology",
+    "applyUrl": "https://www.landed.jobs/jobs/ea1f9325-b5f7-4ecb-aebb-a5a1a31f312b?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Aea1f9325-b5f7-4ecb-aebb-a5a1a31f312b",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "research_science",
+    "level": "",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-10T16:04:34.322Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$852B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:b0f78398-efad-4857-9cd1-f05ba38fb009",
+    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
+    "company": "OpenAI",
+    "companyDomain": "openai.com",
+    "role": "Applied Scientist, Life Sciences - Medicinal Chemistry",
+    "applyUrl": "https://www.landed.jobs/jobs/b0f78398-efad-4857-9cd1-f05ba38fb009?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Ab0f78398-efad-4857-9cd1-f05ba38fb009",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "research_science",
+    "level": "",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-10T16:04:32.126Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$852B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:4c01d626-7203-4cdd-a323-82fcdf6f8187",
+    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
+    "company": "NVIDIA",
+    "companyDomain": "nvidia.com",
+    "role": "Research Intern, AI Agent Evaluation and Generation - Summer 2027",
+    "applyUrl": "https://www.landed.jobs/jobs/4c01d626-7203-4cdd-a323-82fcdf6f8187?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A4c01d626-7203-4cdd-a323-82fcdf6f8187",
+    "location": "Santa Clara, CA",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "intern",
+    "skills": [
+      "AI agents",
+      "LLMs",
+      "Python"
+    ],
+    "posted": "2026-12-10T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$4.9T valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:055bf344-d0b9-41a8-994f-29306f8267b5",
     "companyId": "company_d318762d9a7b1ecbb23619b165e3fabe",
     "company": "Anthropic",
@@ -56,6 +235,87 @@
     "companyBadges": [
       "TrueUp Power 50",
       "$151B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:a302f9d8-8b59-4e74-80aa-c9652a7488dc",
+    "companyId": "company_496a9a7de0a1eb537f6db5d919ea81a0",
+    "company": "Intel",
+    "companyDomain": "intel.com",
+    "role": "AI Applied Research Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/a302f9d8-8b59-4e74-80aa-c9652a7488dc?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Aa302f9d8-8b59-4e74-80aa-c9652a7488dc",
+    "location": "Hillsboro, OR",
+    "locations": [
+      "Hillsboro, OR"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "mid",
+    "skills": [
+      "computer vision",
+      "natural language processing",
+      "AI agents",
+      "Python",
+      "Java",
+      "PyTorch",
+      "TensorFlow"
+    ],
+    "posted": "2026-12-09T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$455B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:c296b8a0-cfe1-4d61-8c0a-4aa4184f77b6",
+    "companyId": "company_496a9a7de0a1eb537f6db5d919ea81a0",
+    "company": "Intel",
+    "companyDomain": "intel.com",
+    "role": "LTD RET Software/Research Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/c296b8a0-cfe1-4d61-8c0a-4aa4184f77b6?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Ac296b8a0-cfe1-4d61-8c0a-4aa4184f77b6",
+    "location": "Hillsboro, OR",
+    "locations": [
+      "Hillsboro, OR"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "mid",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-09T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$455B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:f5c1c1e9-7dff-404f-9b2d-f0ca5c205b30",
+    "companyId": "company_496a9a7de0a1eb537f6db5d919ea81a0",
+    "company": "Intel",
+    "companyDomain": "intel.com",
+    "role": "LTD RET Software/Research Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/f5c1c1e9-7dff-404f-9b2d-f0ca5c205b30?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Af5c1c1e9-7dff-404f-9b2d-f0ca5c205b30",
+    "location": "Hillsboro, OR",
+    "locations": [
+      "Hillsboro, OR"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "research_science",
+    "level": "",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-09T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$455B valuation"
     ]
   },
   {
@@ -386,34 +646,6 @@
     ]
   },
   {
-    "dedupeKey": "job:48f8cf54-bfd5-49a6-9d72-2acacfe32304",
-    "companyId": "company_496a9a7de0a1eb537f6db5d919ea81a0",
-    "company": "Intel",
-    "companyDomain": "intel.com",
-    "role": "Research PhD Intern - AI Systems",
-    "applyUrl": "https://www.landed.jobs/jobs/48f8cf54-bfd5-49a6-9d72-2acacfe32304?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A48f8cf54-bfd5-49a6-9d72-2acacfe32304",
-    "location": "Hillsboro, OR",
-    "locations": [
-      "Hillsboro, OR"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "intern",
-    "skills": [
-      "LLM",
-      "Distributed systems",
-      "Python",
-      "PyTorch"
-    ],
-    "posted": "2026-12-04T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$455B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:62e99a3b-1dde-44e6-9908-700a655dc4e7",
     "companyId": "company_d393b0257ebf2d6838dabbc0549e6f62",
     "company": "Tencent",
@@ -467,34 +699,6 @@
     ]
   },
   {
-    "dedupeKey": "job:01723acb-bbbe-4047-bbe7-89408afe4e8c",
-    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
-    "company": "OpenAI",
-    "companyDomain": "openai.com",
-    "role": "Risk Discovery Analyst, Agentic Risks",
-    "applyUrl": "https://www.landed.jobs/jobs/01723acb-bbbe-4047-bbe7-89408afe4e8c?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A01723acb-bbbe-4047-bbe7-89408afe4e8c",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "San Francisco, CA",
-      "New York City, NY",
-      "Seattle, WA",
-      "Washington, D.C., DC"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "research_science",
-    "level": "mid",
-    "skills": [
-      "AI agents"
-    ],
-    "posted": "2026-12-03T18:14:04.918Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$852B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:a014f2d6-54fe-42f3-9040-e9af212ff6d0",
     "companyId": "company_1c603a86bbc21d3995b243814f60716f",
     "company": "PhysicsX",
@@ -515,54 +719,6 @@
     "companyBadges": [
       "$2.4B valuation",
       "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:a50ffbf7-6782-4a36-973c-b7bcdd19a755",
-    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
-    "company": "OpenAI",
-    "companyDomain": "openai.com",
-    "role": "Research Engineer / Research Scientist, Life Sciences",
-    "applyUrl": "https://www.landed.jobs/jobs/a50ffbf7-6782-4a36-973c-b7bcdd19a755?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Aa50ffbf7-6782-4a36-973c-b7bcdd19a755",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "research_science",
-    "level": "",
-    "skills": [],
-    "posted": "2026-12-03T06:18:57.688Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$852B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:7db65f87-3b95-43af-9670-562fa9050069",
-    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
-    "company": "OpenAI",
-    "companyDomain": "openai.com",
-    "role": "Applied Scientist, Life Sciences",
-    "applyUrl": "https://www.landed.jobs/jobs/7db65f87-3b95-43af-9670-562fa9050069?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A7db65f87-3b95-43af-9670-562fa9050069",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "research_science",
-    "level": "",
-    "skills": [
-      "Python"
-    ],
-    "posted": "2026-12-03T06:15:43.870Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$852B valuation"
     ]
   },
   {
@@ -622,34 +778,6 @@
     ]
   },
   {
-    "dedupeKey": "job:8de7ef83-bbfa-4076-afe4-81c8de56615b",
-    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
-    "company": "NVIDIA",
-    "companyDomain": "nvidia.com",
-    "role": "Applied Research Engineer, Chip Design",
-    "applyUrl": "https://www.landed.jobs/jobs/8de7ef83-bbfa-4076-afe4-81c8de56615b?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A8de7ef83-bbfa-4076-afe4-81c8de56615b",
-    "location": "Santa Clara, CA",
-    "locations": [
-      "Santa Clara, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "research_science",
-    "level": "",
-    "skills": [
-      "Large language models",
-      "RLHF",
-      "Docker",
-      "CI/CD"
-    ],
-    "posted": "2026-12-03T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$4.9T valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:fac84843-08c7-426c-bc2c-43c4d1fc7e3a",
     "companyId": "company_b5b63142bc58c6ae10cf40c55a7d7855",
     "company": "KLA",
@@ -696,41 +824,6 @@
     "level": "senior",
     "skills": [
       "LLMs"
-    ],
-    "posted": "2026-12-02T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$455B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:b3de9118-dc2f-44fd-bc53-cb950478653a",
-    "companyId": "company_496a9a7de0a1eb537f6db5d919ea81a0",
-    "company": "Intel",
-    "companyDomain": "intel.com",
-    "role": "Research Scientist PhD Intern - Graphics, ML",
-    "applyUrl": "https://www.landed.jobs/jobs/b3de9118-dc2f-44fd-bc53-cb950478653a?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Ab3de9118-dc2f-44fd-bc53-cb950478653a",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "research_science",
-    "level": "intern",
-    "skills": [
-      "real-time 3D rendering",
-      "machine learning",
-      "highly parallel algorithms",
-      "image processing",
-      "computer vision",
-      "multi-scale filtering",
-      "Fourier transforms",
-      "optical flow",
-      "feature alignment",
-      "neural rendering",
-      "profiling, debugging, and performance analysis tools"
     ],
     "posted": "2026-12-02T00:00:00.000Z",
     "companyTier": "A",
@@ -804,79 +897,6 @@
     ]
   },
   {
-    "dedupeKey": "job:b4462e53-4644-4387-99d3-43e8d43cff40",
-    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
-    "company": "OpenAI",
-    "companyDomain": "openai.com",
-    "role": "Researcher, Safety Training Evals",
-    "applyUrl": "https://www.landed.jobs/jobs/b4462e53-4644-4387-99d3-43e8d43cff40?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Ab4462e53-4644-4387-99d3-43e8d43cff40",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "",
-    "skills": [],
-    "posted": "2026-12-01T00:11:42.354Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$852B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:1d9efa3d-04c5-4718-a336-ffbf41f1e23f",
-    "companyId": "company_1a1f1762241d4347f22ce5defa6ebcc5",
-    "company": "Applied Materials",
-    "companyDomain": "appliedmaterials.com",
-    "role": "AI Materials Research Director",
-    "applyUrl": "https://www.landed.jobs/jobs/1d9efa3d-04c5-4718-a336-ffbf41f1e23f?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A1d9efa3d-04c5-4718-a336-ffbf41f1e23f",
-    "location": "Santa Clara, CA",
-    "locations": [
-      "Santa Clara, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "director",
-    "skills": [
-      "Python",
-      "PyTorch",
-      "TensorFlow"
-    ],
-    "posted": "2026-12-01T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$403B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:2046879e-4883-4f1b-8622-ccc45d465671",
-    "companyId": "company_496a9a7de0a1eb537f6db5d919ea81a0",
-    "company": "Intel",
-    "companyDomain": "intel.com",
-    "role": "Senior RET Software Research Engineer/Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/2046879e-4883-4f1b-8622-ccc45d465671?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A2046879e-4883-4f1b-8622-ccc45d465671",
-    "location": "Hillsboro, OR",
-    "locations": [
-      "Hillsboro, OR"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "research_science",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-01T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$455B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:d1bdd445-7768-482f-9a15-5d3d0e2fdd4c",
     "companyId": "company_ab6dbf28b31577a984afd46b4edc3065",
     "company": "Qualcomm",
@@ -904,35 +924,6 @@
     "companyBadges": [
       "TrueUp Power 50",
       "$155B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:1b723692-d671-4118-8160-1d1a8b5d7fee",
-    "companyId": "company_0fa3d40aff36fa2be290e9ca55b92715",
-    "company": "Spotify",
-    "companyDomain": "spotify.com",
-    "role": "2027 Summer Internship, Research Scientist - PhD, Content Platform (New York City)",
-    "applyUrl": "https://www.landed.jobs/jobs/1b723692-d671-4118-8160-1d1a8b5d7fee?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A1b723692-d671-4118-8160-1d1a8b5d7fee",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "intern",
-    "skills": [
-      "go",
-      "LLMs",
-      "natural language processing",
-      "Computer Vision",
-      "RecSys"
-    ],
-    "posted": "2026-11-30T20:54:57.465Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Digital Media 50",
-      "$103B valuation"
     ]
   },
   {
@@ -1177,6 +1168,34 @@
     ]
   },
   {
+    "dedupeKey": "job:4f4b04d7-981d-4926-b18f-5ce50429b614",
+    "companyId": "company_cf0f4f756728eba78dd85d7cf3358e9d",
+    "company": "Perplexity",
+    "companyDomain": "perplexity.ai",
+    "role": "Member of Technical Staff (Perplexity Frontier Research)",
+    "applyUrl": "https://www.landed.jobs/jobs/4f4b04d7-981d-4926-b18f-5ce50429b614?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A4f4b04d7-981d-4926-b18f-5ce50429b614",
+    "location": "🌐 Remote (US, UK)",
+    "locations": [
+      "New York City, NY",
+      "Palo Alto, CA",
+      "London, UK",
+      "San Francisco, CA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "research_science",
+    "level": "staff",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-11-25T19:22:40.432Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$18B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:68e11402-3d5c-45c0-b1f9-ab58a381f500",
     "companyId": "company_5f3ed25a8fbe17e0ec38fb3fc85bf8e5",
     "company": "Waymo",
@@ -1328,29 +1347,6 @@
     ]
   },
   {
-    "dedupeKey": "job:6ac7af4b-431e-45ce-babe-3e7ddb5cb902",
-    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
-    "company": "OpenAI",
-    "companyDomain": "openai.com",
-    "role": "Research Engineer / Research Scientist, Health",
-    "applyUrl": "https://www.landed.jobs/jobs/6ac7af4b-431e-45ce-babe-3e7ddb5cb902?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A6ac7af4b-431e-45ce-babe-3e7ddb5cb902",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "research_science",
-    "level": "",
-    "skills": [],
-    "posted": "2026-11-22T17:20:10.700Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$852B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:6bd11397-c862-4e6b-b24c-594bb48ec7f3",
     "companyId": "company_8fe9b30d92d73dc8ed58dcd22019720f",
     "company": "Western Digital",
@@ -1407,9 +1403,10 @@
     "companyDomain": "anthropic.com",
     "role": "Research Engineer, Beneficial Deployments",
     "applyUrl": "https://www.landed.jobs/jobs/40f4fce3-dc51-4e79-b2f4-590b7a3450b5?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A40f4fce3-dc51-4e79-b2f4-590b7a3450b5",
-    "location": "San Francisco, CA",
+    "location": "San Francisco, CA · US",
     "locations": [
-      "San Francisco, CA"
+      "San Francisco, CA",
+      "US"
     ],
     "remote": "",
     "region": "us",
@@ -1561,11 +1558,35 @@
     ]
   },
   {
+    "dedupeKey": "job:feb6a367-4c6f-4a24-8490-52b34326314b",
+    "companyId": "company_2ecd839dec11f6fd9509fde34d00f5eb",
+    "company": "Black Forest Labs",
+    "companyDomain": "bfl.ai",
+    "role": "Research Lead, Evaluations",
+    "applyUrl": "https://www.landed.jobs/jobs/feb6a367-4c6f-4a24-8490-52b34326314b?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Afeb6a367-4c6f-4a24-8490-52b34326314b",
+    "location": "Freiburg, Germany · San Francisco, CA",
+    "locations": [
+      "Freiburg, Germany",
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-17T17:21:45.780Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "$3.3B valuation",
+      "Series B"
+    ]
+  },
+  {
     "dedupeKey": "job:2eb414dd-ca64-48ee-b4b7-e81cc085b585",
     "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
     "company": "Palo Alto Networks",
     "companyDomain": "paloaltonetworks.com",
-    "role": "Principal AI Scientist - Enterprise AI",
+    "role": "Principal AI Researcher - Enterprise AI",
     "applyUrl": "https://www.landed.jobs/jobs/2eb414dd-ca64-48ee-b4b7-e81cc085b585?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A2eb414dd-ca64-48ee-b4b7-e81cc085b585",
     "location": "California, CA",
     "locations": [
@@ -1653,10 +1674,9 @@
     "companyDomain": "horizon3.ai",
     "role": "Research Intern, Adversarial Intelligence",
     "applyUrl": "https://www.landed.jobs/jobs/4b5a074a-b25c-437b-b2e4-11a1dc26d9d1?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A4b5a074a-b25c-437b-b2e4-11a1dc26d9d1",
-    "location": "Chicago, IL · West Lafayette, IN",
+    "location": "Chicago, IL",
     "locations": [
-      "Chicago, IL",
-      "West Lafayette, IN"
+      "Chicago, IL"
     ],
     "remote": "",
     "region": "us",
@@ -1738,44 +1758,15 @@
     ]
   },
   {
-    "dedupeKey": "job:1852b0b0-0814-4d57-939c-7d02e5d86579",
-    "companyId": "company_59701967100c6b909073ab0f42364a86",
-    "company": "WRITER",
-    "companyDomain": "writer.com",
-    "role": "AI research scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/1852b0b0-0814-4d57-939c-7d02e5d86579?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A1852b0b0-0814-4d57-939c-7d02e5d86579",
-    "location": "San Francisco, CA +2",
-    "locations": [
-      "San Francisco, CA",
-      "Seattle, WA",
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "research_science",
-    "level": "mid",
-    "skills": [
-      "NLP",
-      "agentic systems"
-    ],
-    "posted": "2026-11-12T00:14:38.411Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$1.9B valuation",
-      "Series C"
-    ]
-  },
-  {
     "dedupeKey": "job:b10d09a2-8f73-40e6-94ea-a41753a71ef1",
     "companyId": "company_59701967100c6b909073ab0f42364a86",
     "company": "WRITER",
     "companyDomain": "writer.com",
     "role": "Staff/Sr. Staff/Principal AI research scientist",
     "applyUrl": "https://www.landed.jobs/jobs/b10d09a2-8f73-40e6-94ea-a41753a71ef1?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Ab10d09a2-8f73-40e6-94ea-a41753a71ef1",
-    "location": "San Francisco, CA +2",
+    "location": "San Francisco, CA · New York City, NY",
     "locations": [
       "San Francisco, CA",
-      "Seattle, WA",
       "New York City, NY"
     ],
     "remote": "hybrid",
@@ -1786,7 +1777,7 @@
       "NLP",
       "agentic systems"
     ],
-    "posted": "2026-11-12T00:14:32.999Z",
+    "posted": "2026-11-12T00:51:19.822Z",
     "companyTier": "A",
     "companyBadges": [
       "$1.9B valuation",
@@ -1794,67 +1785,63 @@
     ]
   },
   {
-    "dedupeKey": "job:8fc8f00c-a0e1-477c-82cc-c5185ffd8a36",
-    "companyId": "company_420fca1f6f86287bc1e902ad8f9c8773",
-    "company": "TRM Labs",
-    "companyDomain": "trmlabs.com",
-    "role": "AI Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/8fc8f00c-a0e1-477c-82cc-c5185ffd8a36?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A8fc8f00c-a0e1-477c-82cc-c5185ffd8a36",
-    "location": "🌐 Remote (US)",
+    "dedupeKey": "job:1852b0b0-0814-4d57-939c-7d02e5d86579",
+    "companyId": "company_59701967100c6b909073ab0f42364a86",
+    "company": "WRITER",
+    "companyDomain": "writer.com",
+    "role": "AI research scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/1852b0b0-0814-4d57-939c-7d02e5d86579?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A1852b0b0-0814-4d57-939c-7d02e5d86579",
+    "location": "San Francisco, CA · New York City, NY",
     "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "research_science",
-    "level": "senior",
-    "skills": [
-      "AI agents",
-      "Python",
-      "SQL",
-      "Spark",
-      "Airflow",
-      "BigQuery",
-      "LLMs",
-      "fine-tuning"
-    ],
-    "posted": "2026-11-11T20:11:07.444Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "YC S19",
-      "$2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:6b545d99-7313-41f0-96c1-9e6601cf88e3",
-    "companyId": "company_f9ac8c9375c2a8bc87c6ff9dee5a884e",
-    "company": "Liquid AI",
-    "companyDomain": "liquid.ai",
-    "role": "Member of Technical Staff - Research Engineer, Omni",
-    "applyUrl": "https://www.landed.jobs/jobs/6b545d99-7313-41f0-96c1-9e6601cf88e3?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A6b545d99-7313-41f0-96c1-9e6601cf88e3",
-    "location": "Boston, MA",
-    "locations": [
-      "Boston, MA"
+      "San Francisco, CA",
+      "New York City, NY"
     ],
     "remote": "hybrid",
     "region": "us",
-    "family": "ai_machine_learning",
-    "level": "staff",
-    "skills": [],
-    "posted": "2026-11-11T19:22:35.709Z",
+    "family": "research_science",
+    "level": "mid",
+    "skills": [
+      "NLP",
+      "agentic systems"
+    ],
+    "posted": "2026-11-12T00:51:04.732Z",
     "companyTier": "A",
     "companyBadges": [
-      "TrueUp Hot 200",
-      "$2.3B valuation"
+      "$1.9B valuation",
+      "Series C"
     ]
   },
   {
-    "dedupeKey": "job:04ae1644-7125-4167-9a1f-1d64952a1f43",
-    "companyId": "company_f9ac8c9375c2a8bc87c6ff9dee5a884e",
-    "company": "Liquid AI",
-    "companyDomain": "liquid.ai",
-    "role": "Member of Technical Staff - Evaluations",
-    "applyUrl": "https://www.landed.jobs/jobs/04ae1644-7125-4167-9a1f-1d64952a1f43?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A04ae1644-7125-4167-9a1f-1d64952a1f43",
+    "dedupeKey": "job:270b1b1c-06be-46e9-8098-949c6b74ea32",
+    "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
+    "company": "BAE Systems",
+    "companyDomain": "baesystems.com",
+    "role": "FAST Labs - Senior Principal II RF Systems Research Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/270b1b1c-06be-46e9-8098-949c6b74ea32?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A270b1b1c-06be-46e9-8098-949c6b74ea32",
+    "location": "Merrimack, NH",
+    "locations": [
+      "Merrimack, NH"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "principal",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-10T15:04:32.812Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:4f2a1e0e-acc6-438d-adcd-cd3ec9b7086f",
+    "companyId": "company_e96861c5e5152ede64618a0e277d9c81",
+    "company": "Charles Schwab",
+    "companyDomain": "schwab.com",
+    "role": "AI Researcher, AI.x",
+    "applyUrl": "https://www.landed.jobs/jobs/4f2a1e0e-acc6-438d-adcd-cd3ec9b7086f?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A4f2a1e0e-acc6-438d-adcd-cd3ec9b7086f",
     "location": "San Francisco, CA",
     "locations": [
       "San Francisco, CA"
@@ -1862,41 +1849,122 @@
     "remote": "hybrid",
     "region": "us",
     "family": "ai_machine_learning",
-    "level": "staff",
-    "skills": [],
-    "posted": "2026-11-10T18:53:04.323Z",
-    "companyTier": "A",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "LLM"
+    ],
+    "posted": "2026-12-10T05:00:00.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Hot 200",
-      "$2.3B valuation"
+      "Public"
     ]
   },
   {
-    "dedupeKey": "job:3b5cb388-3d26-49d7-8b2f-b161f72659f9",
-    "companyId": "company_9f62e15b04dbf6e6b51ff32857c48294",
-    "company": "Lila Sciences",
-    "companyDomain": "lila.ai",
-    "role": "ML Research Scientist, Environments & Harnesses",
-    "applyUrl": "https://www.landed.jobs/jobs/3b5cb388-3d26-49d7-8b2f-b161f72659f9?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A3b5cb388-3d26-49d7-8b2f-b161f72659f9",
-    "location": "Cambridge, MA +2",
+    "dedupeKey": "job:1249332e-1f6c-40e3-805b-768684eded70",
+    "companyId": "company_54a604165776f4323e0e234ac8105336",
+    "company": "Listen Labs",
+    "companyDomain": "listenlabs.ai",
+    "role": "Member of Technical Staff, Human Simulations Research Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/1249332e-1f6c-40e3-805b-768684eded70?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A1249332e-1f6c-40e3-805b-768684eded70",
+    "location": "San Francisco, CA",
     "locations": [
-      "Cambridge, MA",
-      "London, UK",
       "San Francisco, CA"
     ],
     "remote": "",
     "region": "us",
     "family": "research_science",
-    "level": "mid",
+    "level": "principal",
     "skills": [
-      "Python",
-      "Airflow"
+      "AI agents",
+      "LLMs",
+      "RLHF"
     ],
-    "posted": "2026-11-10T15:37:43.000Z",
-    "companyTier": "A",
+    "posted": "2026-12-10T02:51:28.534Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Hot 200",
-      "$1.3B valuation"
+      "$500M valuation",
+      "Series B"
+    ]
+  },
+  {
+    "dedupeKey": "job:6cb182c0-0fac-4e2d-976c-6bbe09b24543",
+    "companyId": "company_b8a47c7e48c41f0470223b18889960d0",
+    "company": "Bms",
+    "companyDomain": "bms.com",
+    "role": "PhD Co-op, Spatial and Multimodal Biomarker AI",
+    "applyUrl": "https://www.landed.jobs/jobs/6cb182c0-0fac-4e2d-976c-6bbe09b24543?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A6cb182c0-0fac-4e2d-976c-6bbe09b24543",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "intern",
+    "skills": [
+      "AI agents"
+    ],
+    "posted": "2026-12-10T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:bbc19d09-9670-4522-8330-44a916289d90",
+    "companyId": "company_d7b824f4372bb3451701af40e8055d08",
+    "company": "Thomson Reuters",
+    "companyDomain": "thomsonreuters.com",
+    "role": "Senior AI Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/bbc19d09-9670-4522-8330-44a916289d90?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Abbc19d09-9670-4522-8330-44a916289d90",
+    "location": "McLean, VA",
+    "locations": [
+      "McLean, VA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "agentic systems",
+      "LLM",
+      "Kubernetes",
+      "Docker",
+      "CI/CD"
+    ],
+    "posted": "2026-12-10T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:86a9caad-3868-42e7-b12d-3e125391aaef",
+    "companyId": "company_4f814c75bf30a0cc63f884411481449c",
+    "company": "Notion",
+    "companyDomain": "notion.com",
+    "role": "Research Engineer, Notion Labs",
+    "applyUrl": "https://www.landed.jobs/jobs/86a9caad-3868-42e7-b12d-3e125391aaef?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A86a9caad-3868-42e7-b12d-3e125391aaef",
+    "location": "San Francisco, CA · New York City, NY",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "research_science",
+    "level": "",
+    "skills": [
+      "AI agents",
+      "fine-tuning",
+      "Python"
+    ],
+    "posted": "2026-12-09T21:42:33.618Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$11B valuation",
+      "Series C"
     ]
   },
   {
@@ -2110,7 +2178,7 @@
     "companyId": "company_d8aebc0a9913f5e085ee3299265b315c",
     "company": "Adobe",
     "companyDomain": "adobe.com",
-    "role": "2027 University Graduate - Research Scientist/Engineerr",
+    "role": "2027 University Graduate - Research Scientist/Engineer",
     "applyUrl": "https://www.landed.jobs/jobs/5d820b2d-4b1a-4b66-8c5f-49cff3d5b923?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A5d820b2d-4b1a-4b66-8c5f-49cff3d5b923",
     "location": "Seattle, WA",
     "locations": [
@@ -2152,6 +2220,33 @@
     "companyTier": "B",
     "companyBadges": [
       "$99.5B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:aab500d5-739a-4755-b168-a2a6dd386382",
+    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
+    "company": "Cisco",
+    "companyDomain": "cisco.com",
+    "role": "Principal AI Researcher, AISWP (Hybrid)",
+    "applyUrl": "https://www.landed.jobs/jobs/aab500d5-739a-4755-b168-a2a6dd386382?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Aaab500d5-739a-4755-b168-a2a6dd386382",
+    "location": "Seattle, WA · Milpitas, CA",
+    "locations": [
+      "Seattle, WA",
+      "Milpitas, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "principal",
+    "skills": [
+      "PyTorch",
+      "distributed computing",
+      "generative ML"
+    ],
+    "posted": "2026-12-07T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
       "Public"
     ]
   },
@@ -2344,31 +2439,6 @@
     "companyTier": "B",
     "companyBadges": [
       "$99.5B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:4f408293-bd96-4a2e-8d70-1932b843d366",
-    "companyId": "company_b8a47c7e48c41f0470223b18889960d0",
-    "company": "Bms",
-    "companyDomain": "bms.com",
-    "role": "PhD Co-op, Spatial and Multimodal Biomarker AI",
-    "applyUrl": "https://www.landed.jobs/jobs/4f408293-bd96-4a2e-8d70-1932b843d366?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A4f408293-bd96-4a2e-8d70-1932b843d366",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "intern",
-    "skills": [
-      "AI agents",
-      "Python"
-    ],
-    "posted": "2026-12-02T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
       "Public"
     ]
   },
@@ -2606,7 +2676,7 @@
     "companyId": "company_da51505795a3f650af3f7423264a3526",
     "company": "Motorola Solutions",
     "companyDomain": "motorolasolutions.com",
-    "role": "Applied ML Researcher (Waltham, MA Hybrid)",
+    "role": "Applied ML Researcher - Computer Vision (Waltham, MA Hybrid)",
     "applyUrl": "https://www.landed.jobs/jobs/bac60657-4ed0-4317-9b90-006b92138b16?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Abac60657-4ed0-4317-9b90-006b92138b16",
     "location": "Waltham, MA",
     "locations": [
@@ -2842,6 +2912,31 @@
     ]
   },
   {
+    "dedupeKey": "job:d89c3028-f3b3-4748-b4a1-e3719cc8f905",
+    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
+    "company": "Cisco",
+    "companyDomain": "cisco.com",
+    "role": "AI Safety & Reasoning Engineer (Reasoning Transparency)",
+    "applyUrl": "https://www.landed.jobs/jobs/d89c3028-f3b3-4748-b4a1-e3719cc8f905?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Ad89c3028-f3b3-4748-b4a1-e3719cc8f905",
+    "location": "US · San Jose, CA",
+    "locations": [
+      "US",
+      "San Jose, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "senior",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:8c8ac599-bce3-47f2-8d67-166bfcc7f922",
     "companyId": "company_d91d895a1410bab62944c6f4336ac218",
     "company": "Snap",
@@ -3047,50 +3142,6 @@
     ]
   },
   {
-    "dedupeKey": "job:82840b0e-1665-4e7b-8a0d-6db798bd6aad",
-    "companyId": "company_2412a11d937cd925979b43ccc383e95f",
-    "company": "Texas Instruments",
-    "companyDomain": "ti.com",
-    "role": "Synthetic Data for Edge AI System Engineer Intern",
-    "applyUrl": "https://www.landed.jobs/jobs/82840b0e-1665-4e7b-8a0d-6db798bd6aad?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A82840b0e-1665-4e7b-8a0d-6db798bd6aad",
-    "location": "Dallas, TX",
-    "locations": [
-      "Dallas, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-11-19T21:25:10.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:b791c1a1-d07d-4dcd-8221-0e0ad4ca5981",
-    "companyId": "company_2412a11d937cd925979b43ccc383e95f",
-    "company": "Texas Instruments",
-    "companyDomain": "ti.com",
-    "role": "Systems Engineering Intern (Robotics and AI) at Kilby Labs",
-    "applyUrl": "https://www.landed.jobs/jobs/b791c1a1-d07d-4dcd-8221-0e0ad4ca5981?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Ab791c1a1-d07d-4dcd-8221-0e0ad4ca5981",
-    "location": "Dallas, TX",
-    "locations": [
-      "Dallas, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-11-19T20:38:59.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:55e43a7a-4b67-4d01-8246-fd102a69dd7f",
     "companyId": "company_d7b824f4372bb3451701af40e8055d08",
     "company": "Thomson Reuters",
@@ -3114,6 +3165,50 @@
       "PyTorch",
       "LLM"
     ],
+    "posted": "2026-11-19T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:82840b0e-1665-4e7b-8a0d-6db798bd6aad",
+    "companyId": "company_2412a11d937cd925979b43ccc383e95f",
+    "company": "Texas Instruments",
+    "companyDomain": "ti.com",
+    "role": "Synthetic Data for Edge AI System Engineer Intern",
+    "applyUrl": "https://www.landed.jobs/jobs/82840b0e-1665-4e7b-8a0d-6db798bd6aad?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A82840b0e-1665-4e7b-8a0d-6db798bd6aad",
+    "location": "Dallas, TX",
+    "locations": [
+      "Dallas, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "intern",
+    "skills": [],
+    "posted": "2026-11-19T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:b791c1a1-d07d-4dcd-8221-0e0ad4ca5981",
+    "companyId": "company_2412a11d937cd925979b43ccc383e95f",
+    "company": "Texas Instruments",
+    "companyDomain": "ti.com",
+    "role": "Systems Engineering Intern (Robotics and AI) at Kilby Labs",
+    "applyUrl": "https://www.landed.jobs/jobs/b791c1a1-d07d-4dcd-8221-0e0ad4ca5981?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Ab791c1a1-d07d-4dcd-8221-0e0ad4ca5981",
+    "location": "Dallas, TX",
+    "locations": [
+      "Dallas, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "intern",
+    "skills": [],
     "posted": "2026-11-19T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
@@ -3163,41 +3258,6 @@
     "level": "director",
     "skills": [
       "LLM"
-    ],
-    "posted": "2026-11-18T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:303d215a-0cba-457b-910c-8d99ed981b9f",
-    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
-    "company": "Cisco",
-    "companyDomain": "cisco.com",
-    "role": "AI Research Scientist III (Full Time) – United States",
-    "applyUrl": "https://www.landed.jobs/jobs/303d215a-0cba-457b-910c-8d99ed981b9f?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A303d215a-0cba-457b-910c-8d99ed981b9f",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "PyTorch",
-      "large language models",
-      "model training",
-      "fine-tuning",
-      "evaluation",
-      "inference",
-      "optimization",
-      "vLLM",
-      "NVIDIA Triton",
-      "TorchServe",
-      "Docker"
     ],
     "posted": "2026-11-18T00:00:00.000Z",
     "companyTier": "B",
@@ -3319,36 +3379,6 @@
     ]
   },
   {
-    "dedupeKey": "job:1aca7750-d91e-42d7-9edb-2e669e4101c8",
-    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
-    "company": "Cisco",
-    "companyDomain": "cisco.com",
-    "role": "AI Researcher (Remote)",
-    "applyUrl": "https://www.landed.jobs/jobs/1aca7750-d91e-42d7-9edb-2e669e4101c8?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A1aca7750-d91e-42d7-9edb-2e669e4101c8",
-    "location": "San Francisco, CA +2",
-    "locations": [
-      "San Francisco, CA",
-      "New York City, NY",
-      "Seattle, WA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "research_science",
-    "level": "",
-    "skills": [
-      "AI agents",
-      "fine-tuning",
-      "Python",
-      "PyTorch",
-      "TensorFlow"
-    ],
-    "posted": "2026-11-16T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:3866a56a-1ddf-43c3-b288-19c6001da8f1",
     "companyId": "company_ad4025c634174b7fd5bb39b779dc8b19",
     "company": "Zebra Technologies",
@@ -3404,11 +3434,10 @@
     "companyDomain": "snorkel.ai",
     "role": "Research Scientist, Open Benchmarks Red Team",
     "applyUrl": "https://www.landed.jobs/jobs/3af19b3b-e070-4e86-93d7-144fa3a92257?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A3af19b3b-e070-4e86-93d7-144fa3a92257",
-    "location": "New York City, NY +2",
+    "location": "New York City, NY · San Francisco, CA",
     "locations": [
       "New York City, NY",
-      "San Francisco, CA",
-      "Palo Alto, CA"
+      "San Francisco, CA"
     ],
     "remote": "hybrid",
     "region": "us",
@@ -3427,89 +3456,177 @@
     ]
   },
   {
-    "dedupeKey": "job:6ebb7783-c627-45d5-9184-138cd31f003b",
-    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
-    "company": "Booz Allen Hamilton",
-    "companyDomain": "boozallen.com",
-    "role": "Computer Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/6ebb7783-c627-45d5-9184-138cd31f003b?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A6ebb7783-c627-45d5-9184-138cd31f003b",
-    "location": "Washington, D.C., DC · McLean, VA",
+    "dedupeKey": "job:7ffeac11-a558-4cf6-bb20-878b8c68c12b",
+    "companyId": "company_e64890cb27f051a0a6f544f29347493a",
+    "company": "AB Dynamics plc",
+    "companyDomain": "abdynamics.com",
+    "role": "Senior Research Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/7ffeac11-a558-4cf6-bb20-878b8c68c12b?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A7ffeac11-a558-4cf6-bb20-878b8c68c12b",
+    "location": "Torrance, CA",
     "locations": [
-      "Washington, D.C., DC",
-      "McLean, VA"
+      "Torrance, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-11T13:24:28.875Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:9db0a812-aa25-4b15-b7a8-48809013ebeb",
+    "companyId": "company_38f31b823de8115cce4cd453c9946856",
+    "company": "Surgo Health",
+    "companyDomain": "surgohealth.com",
+    "role": "Senior Research Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/9db0a812-aa25-4b15-b7a8-48809013ebeb?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A9db0a812-aa25-4b15-b7a8-48809013ebeb",
+    "location": "Washington, D.C., DC",
+    "locations": [
+      "Washington, D.C., DC"
     ],
     "remote": "hybrid",
     "region": "us",
     "family": "research_science",
-    "level": "",
-    "skills": [
-      "LLMs"
-    ],
-    "posted": "2026-11-12T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:9fcb3868-d81e-42c2-9121-7df6ba759f67",
-    "companyId": "company_c16fac952b7d6b36fbb53d5f5e61abf3",
-    "company": "Cohesity",
-    "companyDomain": "cohesity.com",
-    "role": "Research Engineer, Post-Training & Vision-Language Models",
-    "applyUrl": "https://www.landed.jobs/jobs/9fcb3868-d81e-42c2-9121-7df6ba759f67?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A9fcb3868-d81e-42c2-9121-7df6ba759f67",
-    "location": "Santa Clara, CA",
-    "locations": [
-      "Santa Clara, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
     "level": "senior",
     "skills": [
-      "fine-tuning",
-      "AWS",
-      "Google Cloud"
+      "go",
+      "Databricks",
+      "Azure",
+      "LLMs"
     ],
-    "posted": "2026-11-12T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$3.7B valuation"
-    ]
+    "posted": "2026-12-11T13:23:54.988Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
-    "dedupeKey": "job:0ebbddf8-3e74-4c92-9ea3-cce62abc594b",
-    "companyId": "company_77def3268f5a6166cd4b7161af017d33",
-    "company": "Natera",
-    "companyDomain": "natera.com",
-    "role": "Senior Director of AI Diagnostics",
-    "applyUrl": "https://www.landed.jobs/jobs/0ebbddf8-3e74-4c92-9ea3-cce62abc594b?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A0ebbddf8-3e74-4c92-9ea3-cce62abc594b",
-    "location": "San Carlos, CA · US",
+    "dedupeKey": "job:f64cc2af-5784-4c4f-9ba4-afcf32d919ce",
+    "companyId": "company_076b8c95c79e6ad9603399321fc55f01",
+    "company": "Aether Biomachines",
+    "companyDomain": "aetherbio.com",
+    "role": "Machine Learning Engineer, Model Experimentation",
+    "applyUrl": "https://www.landed.jobs/jobs/f64cc2af-5784-4c4f-9ba4-afcf32d919ce?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Af64cc2af-5784-4c4f-9ba4-afcf32d919ce",
+    "location": "South San Francisco, CA",
     "locations": [
-      "San Carlos, CA",
-      "US"
+      "South San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "",
+    "skills": [
+      "go",
+      "Python",
+      "PyTorch"
+    ],
+    "posted": "2026-12-11T13:23:48.682Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:f416d6d5-91d7-4184-9c7c-8faa02a41cd0",
+    "companyId": "company_945d68013b207f4b55aad7c192cb6892",
+    "company": "Bose Corporation",
+    "companyDomain": "bose.com",
+    "role": "Audio Machine Learning Research Intern | Summer 2027",
+    "applyUrl": "https://www.landed.jobs/jobs/f416d6d5-91d7-4184-9c7c-8faa02a41cd0?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Af416d6d5-91d7-4184-9c7c-8faa02a41cd0",
+    "location": "Framingham, MA",
+    "locations": [
+      "Framingham, MA"
     ],
     "remote": "",
     "region": "us",
     "family": "research_science",
-    "level": "director",
-    "skills": [
-      "Python"
+    "level": "intern",
+    "skills": [],
+    "posted": "2026-12-11T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:95bda9e9-793e-43ed-9ace-b4eefcb464a3",
+    "companyId": "company_35dbd8e30cd14bccf1c3d1dda3bcfc3e",
+    "company": "Alice (Formerly ActiveFence)",
+    "companyDomain": "alice.io",
+    "role": "Senior Responsible AI Researcher",
+    "applyUrl": "https://www.landed.jobs/jobs/95bda9e9-793e-43ed-9ace-b4eefcb464a3?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A95bda9e9-793e-43ed-9ace-b4eefcb464a3",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "San Francisco, CA"
     ],
-    "posted": "2026-11-11T00:13:13.000Z",
-    "companyTier": "B",
+    "remote": "remote",
+    "region": "remote",
+    "family": "research_science",
+    "level": "senior",
+    "skills": [
+      "model evaluation",
+      "adversarial robustness",
+      "design evaluation methodologies",
+      "build safety benchmarks",
+      "red-teaming protocols",
+      "synthetic simulation platforms"
+    ],
+    "posted": "2026-12-10T23:34:26.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:0e54815f-fafe-44b8-8143-01d30728fd41",
+    "companyId": "company_86cb5e2e910c9457ffe71de8301eee34",
+    "company": "Basecamp Research",
+    "companyDomain": "basecamp-research.com",
+    "role": "AI for Biology Fellowship Program",
+    "applyUrl": "https://www.landed.jobs/jobs/0e54815f-fafe-44b8-8143-01d30728fd41?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A0e54815f-fafe-44b8-8143-01d30728fd41",
+    "location": "Boston, MA",
+    "locations": [
+      "Boston, MA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "intern",
+    "skills": [],
+    "posted": "2026-12-10T22:08:03.625Z",
+    "companyTier": "C",
     "companyBadges": [
-      "$38.4B valuation",
-      "Public"
+      "Series B"
     ]
   },
   {
-    "dedupeKey": "job:851b4e02-a5a4-4c1f-8520-58aa7b049a79",
-    "companyId": "company_77def3268f5a6166cd4b7161af017d33",
-    "company": "Natera",
-    "companyDomain": "natera.com",
-    "role": "Senior Director, AI Diagnostics",
-    "applyUrl": "https://www.landed.jobs/jobs/851b4e02-a5a4-4c1f-8520-58aa7b049a79?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A851b4e02-a5a4-4c1f-8520-58aa7b049a79",
+    "dedupeKey": "job:4a6c4a8d-5224-4983-a53e-9693e3de3220",
+    "companyId": "company_127e6d5204800224cc7ef2f8ae8b48f3",
+    "company": "Mytra",
+    "companyDomain": "mytra.ai",
+    "role": "Senior Staff Research Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/4a6c4a8d-5224-4983-a53e-9693e3de3220?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A4a6c4a8d-5224-4983-a53e-9693e3de3220",
+    "location": "Brisbane, CA",
+    "locations": [
+      "Brisbane, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "staff",
+    "skills": [
+      "go",
+      "PyTorch",
+      "LLMs",
+      "fine-tuning"
+    ],
+    "posted": "2026-12-10T20:43:33.271Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series C"
+    ]
+  },
+  {
+    "dedupeKey": "job:34869480-76e9-489b-bd4e-0f1e788f9f31",
+    "companyId": "company_35dbd8e30cd14bccf1c3d1dda3bcfc3e",
+    "company": "Alice (Formerly ActiveFence)",
+    "companyDomain": "alice.io",
+    "role": "Senior GenAI Safety Researcher: Frontier Risk",
+    "applyUrl": "https://www.landed.jobs/jobs/34869480-76e9-489b-bd4e-0f1e788f9f31?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A34869480-76e9-489b-bd4e-0f1e788f9f31",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -3517,93 +3634,238 @@
     "remote": "remote",
     "region": "remote",
     "family": "research_science",
-    "level": "director",
+    "level": "senior",
     "skills": [
-      "Python"
+      "Offensive security"
     ],
-    "posted": "2026-11-11T00:13:11.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$38.4B valuation",
-      "Public"
-    ]
+    "posted": "2026-12-10T20:03:18.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
-    "dedupeKey": "job:c31ef6d2-6dc4-4d6c-9b19-70589092adc0",
-    "companyId": "company_887c4433efad2c2e488eb916f1c8445d",
-    "company": "Amgen",
-    "companyDomain": "amgen.com",
-    "role": "Director, AI and Machine Learning",
-    "applyUrl": "https://www.landed.jobs/jobs/c31ef6d2-6dc4-4d6c-9b19-70589092adc0?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Ac31ef6d2-6dc4-4d6c-9b19-70589092adc0",
-    "location": "South San Francisco, CA · Thousand Oaks, CA",
+    "dedupeKey": "job:32116148-6fce-45a2-be9a-225981260f74",
+    "companyId": "company_dfe8f043873486ba6bd803c61a863c12",
+    "company": "STR",
+    "companyDomain": "str.us",
+    "role": "Senior Cyber AI Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/32116148-6fce-45a2-be9a-225981260f74?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A32116148-6fce-45a2-be9a-225981260f74",
+    "location": "Woburn, MA",
     "locations": [
-      "South San Francisco, CA",
-      "Thousand Oaks, CA"
+      "Woburn, MA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "C++",
+      "LLMs"
+    ],
+    "posted": "2026-12-10T17:41:29.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:64db48f7-281c-4137-b477-a7d5c5edb575",
+    "companyId": "company_d043d73dcd82f7a3aba705973004de21",
+    "company": "DatologyAI",
+    "companyDomain": "datologyai.com",
+    "role": "Research Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/64db48f7-281c-4137-b477-a7d5c5edb575?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A64db48f7-281c-4137-b477-a7d5c5edb575",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
     ],
     "remote": "hybrid",
     "region": "us",
     "family": "research_science",
-    "level": "director",
+    "level": "mid",
     "skills": [
-      "model evaluation"
+      "PyTorch",
+      "Spark",
+      "Snowflake"
     ],
-    "posted": "2026-11-11T00:00:00.000Z",
-    "companyTier": "B",
+    "posted": "2026-12-10T16:15:59.739Z",
+    "companyTier": "C",
     "companyBadges": [
-      "Public"
+      "Series A"
     ]
   },
   {
-    "dedupeKey": "job:6eb809a7-4f61-471e-b8bf-1401d2207097",
-    "companyId": "company_77def3268f5a6166cd4b7161af017d33",
-    "company": "Natera",
-    "companyDomain": "natera.com",
-    "role": "Staff Scientist, Machine Learning (Genomics)",
-    "applyUrl": "https://www.landed.jobs/jobs/6eb809a7-4f61-471e-b8bf-1401d2207097?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A6eb809a7-4f61-471e-b8bf-1401d2207097",
-    "location": "San Carlos, CA · US",
+    "dedupeKey": "job:74ecb6f8-09cd-4d0f-8550-72139d93af92",
+    "companyId": "company_35dbd8e30cd14bccf1c3d1dda3bcfc3e",
+    "company": "Alice (Formerly ActiveFence)",
+    "companyDomain": "alice.io",
+    "role": "Principal AI Research Cybersecurity Scientist (Bay Area)",
+    "applyUrl": "https://www.landed.jobs/jobs/74ecb6f8-09cd-4d0f-8550-72139d93af92?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A74ecb6f8-09cd-4d0f-8550-72139d93af92",
+    "location": "🌐 Remote (US)",
     "locations": [
-      "San Carlos, CA",
-      "US"
+      "San Francisco, CA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "research_science",
+    "level": "principal",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "LLMs",
+      "foundation models",
+      "benchmarking",
+      "evaluation methodologies",
+      "autonomous security agents",
+      "vulnerability research",
+      "penetration-testing automation",
+      "LLM red teaming",
+      "adversarial machine learning",
+      "prompt injection"
+    ],
+    "posted": "2026-12-10T16:15:03.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:8ead1a00-caf8-4928-bef2-ad42a064bcad",
+    "companyId": "company_621cdb185a1510f4c2c3c5e39f9dd285",
+    "company": "SimIS Inc.",
+    "companyDomain": "simisinc.com",
+    "role": "Artificial Intelligence (AI) Subject Matter Expert (SME) (T)",
+    "applyUrl": "https://www.landed.jobs/jobs/8ead1a00-caf8-4928-bef2-ad42a064bcad?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A8ead1a00-caf8-4928-bef2-ad42a064bcad",
+    "location": "Alexandria, VA",
+    "locations": [
+      "Alexandria, VA"
     ],
     "remote": "",
     "region": "us",
     "family": "research_science",
     "level": "staff",
-    "skills": [
-      "SQL",
-      "Docker"
+    "skills": [],
+    "posted": "2026-12-10T09:39:35.960Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:5e208bab-235f-4fca-a84b-c6666cb32877",
+    "companyId": "company_0b9d77e101e979c1c4863fe7236844f6",
+    "company": "Ancestry",
+    "companyDomain": "ancestry.com",
+    "role": "AI Discovery Co-Op - Agentic Personalization",
+    "applyUrl": "https://www.landed.jobs/jobs/5e208bab-235f-4fca-a84b-c6666cb32877?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A5e208bab-235f-4fca-a84b-c6666cb32877",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Remote"
     ],
-    "posted": "2026-11-10T20:36:40.000Z",
-    "companyTier": "B",
+    "remote": "remote",
+    "region": "remote",
+    "family": "ai_machine_learning",
+    "level": "intern",
+    "skills": [
+      "LLMs",
+      "ranking models",
+      "embeddings",
+      "Python",
+      "SQL",
+      "PyTorch",
+      "agent orchestration",
+      "RAG",
+      "fine-tuning",
+      "vLLM"
+    ],
+    "posted": "2026-12-10T00:00:00.000Z",
+    "companyTier": "C",
     "companyBadges": [
-      "$38.4B valuation",
-      "Public"
+      "$4.7B valuation"
     ]
   },
   {
-    "dedupeKey": "job:6c5b104b-201b-4f88-bc93-3fb1e2d0c042",
-    "companyId": "company_77def3268f5a6166cd4b7161af017d33",
-    "company": "Natera",
-    "companyDomain": "natera.com",
-    "role": "Staff Scientist, Machine Learning (Genomics)",
-    "applyUrl": "https://www.landed.jobs/jobs/6c5b104b-201b-4f88-bc93-3fb1e2d0c042?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A6c5b104b-201b-4f88-bc93-3fb1e2d0c042",
+    "dedupeKey": "job:8f33d6c9-0413-49da-96b2-344541d3d7e1",
+    "companyId": "company_fa1820d3f487280bde78f03a71bad359",
+    "company": "U175 (FCRS = US175) Novartis Institutes for BioMedical Research, Inc.",
+    "companyDomain": "novartis.com",
+    "role": "Discovery AI Team Lead: Next-Generation Drug Discovery",
+    "applyUrl": "https://www.landed.jobs/jobs/8f33d6c9-0413-49da-96b2-344541d3d7e1?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A8f33d6c9-0413-49da-96b2-344541d3d7e1",
+    "location": "San Diego, CA · Cambridge, MA",
+    "locations": [
+      "San Diego, CA",
+      "Cambridge, MA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "research_science",
+    "level": "senior",
+    "skills": [
+      "AI agents"
+    ],
+    "posted": "2026-12-10T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:afde260e-6968-4200-8db3-11b4fc3c6809",
+    "companyId": "company_d5bbfd9ef940a56283addfadeccd6357",
+    "company": "Goaly",
+    "companyDomain": "goaly.ai",
+    "role": "AI Research Scientist Intern - Summer 2027 (PHD/MS)",
+    "applyUrl": "https://www.landed.jobs/jobs/afde260e-6968-4200-8db3-11b4fc3c6809?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Aafde260e-6968-4200-8db3-11b4fc3c6809",
+    "location": "Palo Alto, CA",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "intern",
+    "skills": [
+      "Python",
+      "PyTorch"
+    ],
+    "posted": "2026-12-09T20:18:56.532Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:cac99ab1-99c0-4248-8f81-4ff056ddf996",
+    "companyId": "company_bf73b7a1f8f5b263921bc99cc537b728",
+    "company": "Magic",
+    "companyDomain": "magic.dev",
+    "role": "Member of Technical Staff, Alignment Research",
+    "applyUrl": "https://www.landed.jobs/jobs/cac99ab1-99c0-4248-8f81-4ff056ddf996?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Acac99ab1-99c0-4248-8f81-4ff056ddf996",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "staff",
+    "skills": [],
+    "posted": "2026-12-09T15:29:38.299Z",
+    "companyTier": "C",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:47bc9e00-4328-4a53-b32b-ae5928e382a3",
+    "companyId": "company_5fd7336b68deb0018aec92865b0dcd8b",
+    "company": "LatchBio",
+    "companyDomain": "latch.bio",
+    "role": "AI Biologist - Virology",
+    "applyUrl": "https://www.landed.jobs/jobs/47bc9e00-4328-4a53-b32b-ae5928e382a3?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A47bc9e00-4328-4a53-b32b-ae5928e382a3",
     "location": "🌐 Remote (US)",
     "locations": [
-      "US"
+      "San Francisco, CA"
     ],
     "remote": "remote",
     "region": "remote",
     "family": "research_science",
-    "level": "staff",
+    "level": "mid",
     "skills": [
-      "SQL",
-      "Docker"
+      "AI agents"
     ],
-    "posted": "2026-11-10T20:36:38.000Z",
-    "companyTier": "B",
+    "posted": "2026-12-09T09:37:58.324Z",
+    "companyTier": "C",
     "companyBadges": [
-      "$38.4B valuation",
-      "Public"
+      "Series A"
     ]
   },
   {
@@ -3629,27 +3891,48 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:14c4295b-b02f-4877-99a3-095ffd658208",
-    "companyId": "company_fe9c876b4ed34065159b9e217366a357",
-    "company": "Sciforium",
-    "companyDomain": "sciforium.com",
-    "role": "Research Engineer – Foundation Model Data",
-    "applyUrl": "https://www.landed.jobs/jobs/14c4295b-b02f-4877-99a3-095ffd658208?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A14c4295b-b02f-4877-99a3-095ffd658208",
-    "location": "San Francisco, CA",
+    "dedupeKey": "job:5f67f92d-65be-44d3-b2a7-8bf4fd7b6eee",
+    "companyId": "company_f639b32d415748eb55e46cee653acd2d",
+    "company": "The Aerospace Corporation",
+    "companyDomain": "aerospace.org",
+    "role": "Chemical Propulsion Research Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/5f67f92d-65be-44d3-b2a7-8bf4fd7b6eee?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A5f67f92d-65be-44d3-b2a7-8bf4fd7b6eee",
+    "location": "El Segundo, CA",
     "locations": [
-      "San Francisco, CA"
+      "El Segundo, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "senior",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-09T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:63bc2fbd-d0d3-4bbe-8203-d030d6213006",
+    "companyId": "company_239bf2089fa365dae5de3cc61de5dfb5",
+    "company": "Heinz",
+    "companyDomain": "heinz.com",
+    "role": "Principal AI Researcher",
+    "applyUrl": "https://www.landed.jobs/jobs/63bc2fbd-d0d3-4bbe-8203-d030d6213006?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A63bc2fbd-d0d3-4bbe-8203-d030d6213006",
+    "location": "Chicago, IL",
+    "locations": [
+      "Chicago, IL"
     ],
     "remote": "hybrid",
     "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
+    "family": "research_science",
+    "level": "principal",
     "skills": [
-      "LLMs",
+      "natural language processing",
       "Python",
-      "RLHF",
-      "Computer Vision"
+      "ReAct"
     ],
-    "posted": "2026-12-09T00:00:59.356Z",
+    "posted": "2026-12-09T00:00:00.000Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -3702,33 +3985,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:95bda9e9-793e-43ed-9ace-b4eefcb464a3",
-    "companyId": "company_35dbd8e30cd14bccf1c3d1dda3bcfc3e",
-    "company": "Alice (Formerly ActiveFence)",
-    "companyDomain": "alice.io",
-    "role": "Senior Responsible AI Researcher",
-    "applyUrl": "https://www.landed.jobs/jobs/95bda9e9-793e-43ed-9ace-b4eefcb464a3?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A95bda9e9-793e-43ed-9ace-b4eefcb464a3",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "research_science",
-    "level": "senior",
-    "skills": [
-      "model evaluation",
-      "adversarial robustness",
-      "design evaluation methodologies",
-      "build safety benchmarks",
-      "red-teaming protocols",
-      "synthetic simulation platforms"
-    ],
-    "posted": "2026-12-08T22:52:45.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:f2f9c96c-a2f1-46ff-aae5-05185b44fd3b",
     "companyId": "company_a32bf434ef3cabfc77c522d03096d3a9",
     "company": "Bosch",
@@ -3751,66 +4007,6 @@
     "posted": "2026-12-08T21:34:31.586Z",
     "companyTier": "U",
     "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:74ecb6f8-09cd-4d0f-8550-72139d93af92",
-    "companyId": "company_35dbd8e30cd14bccf1c3d1dda3bcfc3e",
-    "company": "Alice (Formerly ActiveFence)",
-    "companyDomain": "alice.io",
-    "role": "Principal AI Research Cybersecurity Scientist (Bay Area)",
-    "applyUrl": "https://www.landed.jobs/jobs/74ecb6f8-09cd-4d0f-8550-72139d93af92?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A74ecb6f8-09cd-4d0f-8550-72139d93af92",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "research_science",
-    "level": "principal",
-    "skills": [
-      "Python",
-      "PyTorch",
-      "LLMs",
-      "foundation models",
-      "benchmarking",
-      "evaluation methodologies",
-      "autonomous security agents",
-      "vulnerability research",
-      "penetration-testing automation",
-      "LLM red teaming",
-      "adversarial machine learning",
-      "prompt injection"
-    ],
-    "posted": "2026-12-08T20:45:26.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:e456aa55-9dfc-49a8-b1ec-5d797ea14504",
-    "companyId": "company_77dc7aad626c118768b2625d1587c1a7",
-    "company": "Absci",
-    "companyDomain": "absci.com",
-    "role": "AI Research Intern, Antibody Design",
-    "applyUrl": "https://www.landed.jobs/jobs/e456aa55-9dfc-49a8-b1ec-5d797ea14504?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Ae456aa55-9dfc-49a8-b1ec-5d797ea14504",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "intern",
-    "skills": [
-      "Python",
-      "PyTorch",
-      "AI agents",
-      "multi-GPU"
-    ],
-    "posted": "2026-12-08T20:18:21.566Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Public"
-    ]
   },
   {
     "dedupeKey": "job:1c249b47-8630-443a-becc-7e46b321caef",
@@ -4039,6 +4235,28 @@
       "distributed training"
     ],
     "posted": "2026-12-07T23:01:42.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:c03dada1-e7b2-4787-9a35-8c9bade4f90c",
+    "companyId": "company_f8016f86e0e3105957a89339c4a2e43f",
+    "company": "Marathon Fusion",
+    "companyDomain": "marathonfusion.com",
+    "role": "Research Engineer / Scientist – Plasmas",
+    "applyUrl": "https://www.landed.jobs/jobs/c03dada1-e7b2-4787-9a35-8c9bade4f90c?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Ac03dada1-e7b2-4787-9a35-8c9bade4f90c",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "mid",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-07T23:00:31.747Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -4411,6 +4629,29 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:754d5086-c1e8-42b7-89f5-2e8069d7c14f",
+    "companyId": "company_2859c2cf9179f538bfe435fd89670c98",
+    "company": "Toyon Research Corporation",
+    "companyDomain": "toyon.com",
+    "role": "Deep Learning Algorithm Developer",
+    "applyUrl": "https://www.landed.jobs/jobs/754d5086-c1e8-42b7-89f5-2e8069d7c14f?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A754d5086-c1e8-42b7-89f5-2e8069d7c14f",
+    "location": "Fort Collins, CO",
+    "locations": [
+      "Fort Collins, CO"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "mid",
+    "skills": [
+      "PyTorch",
+      "TensorFlow"
+    ],
+    "posted": "2026-12-05T06:46:01.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:6ea027ff-12c5-4898-9170-3d87180ae699",
     "companyId": "company_b7a0132346684603ac3ff2a46e2e6a7f",
     "company": "Preference Model",
@@ -4427,6 +4668,72 @@
     "level": "intern",
     "skills": [],
     "posted": "2026-12-05T04:23:15.323Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:66ca7f6b-7a64-4aac-be18-496ed1f884fe",
+    "companyId": "company_139a6365e3d5ac9ddaef5ac1d2914f50",
+    "company": "Transluce",
+    "companyDomain": "transluce.org",
+    "role": "Scientific Lead - Human Flourishing",
+    "applyUrl": "https://www.landed.jobs/jobs/66ca7f6b-7a64-4aac-be18-496ed1f884fe?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A66ca7f6b-7a64-4aac-be18-496ed1f884fe",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "senior",
+    "skills": [
+      "LLM"
+    ],
+    "posted": "2026-12-05T01:18:51.987Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:7b50ecee-3094-4c83-8296-182ea9c6cf3d",
+    "companyId": "company_d14d666888e924659321705568d2c0ca",
+    "company": "Kinetic Systems",
+    "companyDomain": "kineticsystems.ai",
+    "role": "Clinical AI Research Fellowship",
+    "applyUrl": "https://www.landed.jobs/jobs/7b50ecee-3094-4c83-8296-182ea9c6cf3d?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A7b50ecee-3094-4c83-8296-182ea9c6cf3d",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "research_science",
+    "level": "intern",
+    "skills": [],
+    "posted": "2026-12-05T01:06:31.095Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:d499b368-4b9b-467c-afec-ff40b7a3414d",
+    "companyId": "company_7181b4d052a2a7040020498fd1c9488c",
+    "company": "MBZUAI (Mohamed bin Zayed University of Artificial Intelligence)",
+    "companyDomain": "mbzuai.ac.ae",
+    "role": "Research Scientist, World Model (Training)",
+    "applyUrl": "https://www.landed.jobs/jobs/d499b368-4b9b-467c-afec-ff40b7a3414d?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Ad499b368-4b9b-467c-afec-ff40b7a3414d",
+    "location": "Sunnyvale, CA",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "",
+    "skills": [
+      "LLMs",
+      "PyTorch",
+      "GPU training"
+    ],
+    "posted": "2026-12-04T19:47:49.209Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -4455,6 +4762,30 @@
     "companyBadges": [
       "Series A"
     ]
+  },
+  {
+    "dedupeKey": "job:72abbbbd-1435-44b5-899d-db79fd953220",
+    "companyId": "company_7181b4d052a2a7040020498fd1c9488c",
+    "company": "MBZUAI (Mohamed bin Zayed University of Artificial Intelligence)",
+    "companyDomain": "mbzuai.ac.ae",
+    "role": "Research Scientist, World Model (Evaluations & Safety)",
+    "applyUrl": "https://www.landed.jobs/jobs/72abbbbd-1435-44b5-899d-db79fd953220?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A72abbbbd-1435-44b5-899d-db79fd953220",
+    "location": "Sunnyvale, CA",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "",
+    "skills": [
+      "LLMs",
+      "PyTorch",
+      "GPU training"
+    ],
+    "posted": "2026-12-04T18:54:42.984Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
     "dedupeKey": "job:65d59b7c-9fb6-4cd8-9d19-7ea7228c8f8f",
@@ -4739,6 +5070,26 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:77b892ea-7c0f-41fb-8798-3b1c1f464130",
+    "companyId": "company_b72251b4dd3b35c03235e78b8bdb11d8",
+    "company": "Archer (YC P26)",
+    "companyDomain": "archermoney.com",
+    "role": "AI Research Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/77b892ea-7c0f-41fb-8798-3b1c1f464130?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A77b892ea-7c0f-41fb-8798-3b1c1f464130",
+    "location": "San Jose, CA",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "",
+    "skills": [],
+    "posted": "2026-12-03T00:45:00.000Z",
+    "companyTier": "C",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:fdf2ee9a-0d0d-4cc5-9f94-cc0df023979a",
     "companyId": "company_03e1ecf9d85c6a62fa2c8d42402fb041",
     "company": "JeffreyM Consulting",
@@ -4848,6 +5199,46 @@
       "LLM"
     ],
     "posted": "2026-12-02T19:34:33.967Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:afdd97de-20b7-4ccf-aea0-84a55c840bb3",
+    "companyId": "company_31c607517c706bbe4fca790599ffd821",
+    "company": "Cambridge Boston Alignment Initiative",
+    "companyDomain": "cbai.ai",
+    "role": "Research Manager, AI Safety",
+    "applyUrl": "https://www.landed.jobs/jobs/afdd97de-20b7-4ccf-aea0-84a55c840bb3?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Aafdd97de-20b7-4ccf-aea0-84a55c840bb3",
+    "location": "Cambridge, MA",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "",
+    "skills": [],
+    "posted": "2026-12-02T19:01:01.656Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:c7a5625b-5f50-4c51-b376-e6a396d9f174",
+    "companyId": "company_31c607517c706bbe4fca790599ffd821",
+    "company": "Cambridge Boston Alignment Initiative",
+    "companyDomain": "cbai.ai",
+    "role": "Research Manager, AIxBio",
+    "applyUrl": "https://www.landed.jobs/jobs/c7a5625b-5f50-4c51-b376-e6a396d9f174?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Ac7a5625b-5f50-4c51-b376-e6a396d9f174",
+    "location": "Cambridge, MA",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "",
+    "skills": [],
+    "posted": "2026-12-02T19:00:05.216Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -4986,6 +5377,28 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:23da83e9-a73a-4171-82dd-8d48c7fed9c2",
+    "companyId": "company_785e628c3f3b8fd3f0339f463a194c05",
+    "company": "IDC",
+    "companyDomain": "idc.com",
+    "role": "Vice President Physical AI",
+    "applyUrl": "https://www.landed.jobs/jobs/23da83e9-a73a-4171-82dd-8d48c7fed9c2?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A23da83e9-a73a-4171-82dd-8d48c7fed9c2",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "research_science",
+    "level": "vp",
+    "skills": [],
+    "posted": "2026-12-02T05:00:00.000Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "$1.3B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:ffdd6b0e-ca67-4ac5-91d4-085c07c4d488",
     "companyId": "company_85923709b819b5d1b286b7395a63c69f",
     "company": "Parallel Bio",
@@ -5009,6 +5422,26 @@
       "YC S21",
       "Series A"
     ]
+  },
+  {
+    "dedupeKey": "job:1d416195-d41e-42e3-9121-a5b125e6b394",
+    "companyId": "company_b92744d1a876ee9f46d082394631189b",
+    "company": "Globus Medical",
+    "companyDomain": "globusmedical.com",
+    "role": "Associate Research Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/1d416195-d41e-42e3-9121-a5b125e6b394?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A1d416195-d41e-42e3-9121-a5b125e6b394",
+    "location": "Audubon, PA",
+    "locations": [
+      "Audubon, PA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-02T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
     "dedupeKey": "job:b3ca6075-7353-4203-8030-c61d377a7d0e",
@@ -5398,26 +5831,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:00b163df-2502-4c46-bc02-c1e7c8ca9fe9",
-    "companyId": "company_d54d5ea7502c84c1031da5291241276f",
-    "company": "Harvard University",
-    "companyDomain": "harvard.edu",
-    "role": "Research Associate - Data Science and AI for Leaders, Division of Research and Faculty Development",
-    "applyUrl": "https://www.landed.jobs/jobs/00b163df-2502-4c46-bc02-c1e7c8ca9fe9?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A00b163df-2502-4c46-bc02-c1e7c8ca9fe9",
-    "location": "Boston, MA",
-    "locations": [
-      "Boston, MA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "research_science",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-11-30T14:29:25.713Z",
-    "companyTier": "C",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:8b53c4cb-00b9-4309-9ce9-f032a65a09c0",
     "companyId": "company_5e000907e8f72192933f84c04d1a8335",
     "company": "IMC",
@@ -5536,31 +5949,6 @@
       "large language models"
     ],
     "posted": "2026-11-30T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:ab71b38b-0e4b-48e2-a830-5ef8c8274950",
-    "companyId": "company_fe6f434566770ee60c7b2c0c455d655e",
-    "company": "NetApp",
-    "companyDomain": "netapp.com",
-    "role": "Principal Technologist - Data & AI Infrastructure Research",
-    "applyUrl": "https://www.landed.jobs/jobs/ab71b38b-0e4b-48e2-a830-5ef8c8274950?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Aab71b38b-0e4b-48e2-a830-5ef8c8274950",
-    "location": "Home - United States National (HOMEUSN) +2",
-    "locations": [
-      "Home - United States National (HOMEUSN)",
-      "Home - United States Premium (HOMEUSP)",
-      "Home - United States Tier 2 (HOMEUSB)"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "principal",
-    "skills": [
-      "Python",
-      "SQL"
-    ],
-    "posted": "2026-11-26T19:21:44.375Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -5689,6 +6077,30 @@
     ]
   },
   {
+    "dedupeKey": "job:210dc689-ba4e-465d-a14a-195571b2dc85",
+    "companyId": "company_7181b4d052a2a7040020498fd1c9488c",
+    "company": "MBZUAI (Mohamed bin Zayed University of Artificial Intelligence)",
+    "companyDomain": "mbzuai.ac.ae",
+    "role": "Research Scientist – Recursive Self-Improvement",
+    "applyUrl": "https://www.landed.jobs/jobs/210dc689-ba4e-465d-a14a-195571b2dc85?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A210dc689-ba4e-465d-a14a-195571b2dc85",
+    "location": "Sunnyvale, CA",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "mid",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "distributed training"
+    ],
+    "posted": "2026-11-24T20:36:05.186Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:129a54e3-7b28-4e5b-8196-d55b66622884",
     "companyId": "company_819e91ba294b66fe7084f78390e33955",
     "company": "Arcadia Science",
@@ -5775,6 +6187,51 @@
       "model evaluation"
     ],
     "posted": "2026-11-24T07:03:31.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:419ae105-c371-4293-ba6d-9248fdf66dd0",
+    "companyId": "company_a30a2a5c70efb6edd8240cc566078a12",
+    "company": "NTT DATA AIVista",
+    "companyDomain": "nttdata-aivista.com",
+    "role": "Member of Technical Staff - Applied Scientist I [Formal Methods for AI Driven Software Development Life Cycle]",
+    "applyUrl": "https://www.landed.jobs/jobs/419ae105-c371-4293-ba6d-9248fdf66dd0?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A419ae105-c371-4293-ba6d-9248fdf66dd0",
+    "location": "San Francisco, CA · Bellevue, WA",
+    "locations": [
+      "San Francisco, CA",
+      "Bellevue, WA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "research_science",
+    "level": "senior",
+    "skills": [
+      "continuous integration",
+      "Python",
+      "distributed systems"
+    ],
+    "posted": "2026-11-24T01:38:28.295Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:2c80ddc8-f0f9-446a-97d4-0b76fc5d3eca",
+    "companyId": "company_946f190b786041b3fe34b3b70553d903",
+    "company": "Trajectory Labs, PBC",
+    "companyDomain": "trajectorylabs.com",
+    "role": "Member of Technical Staff, Automating AI Safety Research",
+    "applyUrl": "https://www.landed.jobs/jobs/2c80ddc8-f0f9-446a-97d4-0b76fc5d3eca?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A2c80ddc8-f0f9-446a-97d4-0b76fc5d3eca",
+    "location": "Berkeley, CA",
+    "locations": [
+      "Berkeley, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "staff",
+    "skills": [],
+    "posted": "2026-11-24T00:16:50.989Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -5993,6 +6450,28 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:3d801ef0-e3b9-4cc7-b655-bc4253bdf205",
+    "companyId": "company_a6a2ce0ee91a9aebaf80cff330925a2b",
+    "company": "Florida Atlantic University",
+    "companyDomain": "fau.edu",
+    "role": "Postdoctoral Fellow - ISMART",
+    "applyUrl": "https://www.landed.jobs/jobs/3d801ef0-e3b9-4cc7-b655-bc4253bdf205?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A3d801ef0-e3b9-4cc7-b655-bc4253bdf205",
+    "location": "Boca Raton, FL",
+    "locations": [
+      "Boca Raton, FL"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "",
+    "skills": [
+      "LLM"
+    ],
+    "posted": "2026-11-23T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:73d86fce-e92d-4ef5-b5ec-9c2db0357d7e",
     "companyId": "company_ba00d8f00678c8ac5e7282812f67028e",
     "company": "Trellix",
@@ -6009,31 +6488,6 @@
     "level": "principal",
     "skills": [],
     "posted": "2026-11-23T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:419ae105-c371-4293-ba6d-9248fdf66dd0",
-    "companyId": "company_a30a2a5c70efb6edd8240cc566078a12",
-    "company": "NTT DATA AIVista",
-    "companyDomain": "nttdata-aivista.com",
-    "role": "Member of Technical Staff - Applied Scientist I [Formal Methods for AI Driven Software Development Life Cycle]",
-    "applyUrl": "https://www.landed.jobs/jobs/419ae105-c371-4293-ba6d-9248fdf66dd0?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A419ae105-c371-4293-ba6d-9248fdf66dd0",
-    "location": "San Francisco, CA · Bellevue, WA",
-    "locations": [
-      "San Francisco, CA",
-      "Bellevue, WA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "research_science",
-    "level": "senior",
-    "skills": [
-      "continuous integration",
-      "Python",
-      "distributed systems"
-    ],
-    "posted": "2026-11-22T02:16:39.849Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -6314,6 +6768,48 @@
     "skills": [],
     "posted": "2026-11-20T05:00:00.000Z",
     "companyTier": "C",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:e0e7ce15-86b6-4776-b987-c0b590bced93",
+    "companyId": "company_785e628c3f3b8fd3f0339f463a194c05",
+    "company": "IDC",
+    "companyDomain": "idc.com",
+    "role": "Research Director, Agentic AI Platforms",
+    "applyUrl": "https://www.landed.jobs/jobs/e0e7ce15-86b6-4776-b987-c0b590bced93?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Ae0e7ce15-86b6-4776-b987-c0b590bced93",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "research_science",
+    "level": "director",
+    "skills": [],
+    "posted": "2026-11-20T05:00:00.000Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "$1.3B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:f093830f-d131-4119-b8c2-31d59c39095f",
+    "companyId": "company_d31517e7f42ffe0070a806aeb5ff24f8",
+    "company": "Cook Medical",
+    "companyDomain": "cookmedical.com",
+    "role": "Biomedical Research Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/f093830f-d131-4119-b8c2-31d59c39095f?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Af093830f-d131-4119-b8c2-31d59c39095f",
+    "location": "West Lafayette, IN",
+    "locations": [
+      "West Lafayette, IN"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-11-20T05:00:00.000Z",
+    "companyTier": "U",
     "companyBadges": []
   },
   {
@@ -6625,28 +7121,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:e0e7ce15-86b6-4776-b987-c0b590bced93",
-    "companyId": "company_785e628c3f3b8fd3f0339f463a194c05",
-    "company": "IDC",
-    "companyDomain": "idc.com",
-    "role": "Research Director, Agentic AI Platforms",
-    "applyUrl": "https://www.landed.jobs/jobs/e0e7ce15-86b6-4776-b987-c0b590bced93?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Ae0e7ce15-86b6-4776-b987-c0b590bced93",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "research_science",
-    "level": "director",
-    "skills": [],
-    "posted": "2026-11-19T05:00:00.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "$1.3B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:238a5862-a9ba-4819-bf2d-1187c7b92bba",
     "companyId": "company_acadd4f906e19c9a38b31582168d1558",
     "company": "ONE",
@@ -6691,6 +7165,26 @@
       "PyTorch"
     ],
     "posted": "2026-11-19T03:09:20.797Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:2b4cdec2-f243-4b7d-b90c-a831a82e7aae",
+    "companyId": "company_4b8d6c7e2edf2598f55169939886b105",
+    "company": "First Person Labs PBC",
+    "companyDomain": "fpl.company",
+    "role": "Research Engineer/Scientist, Human-Computer Interaction",
+    "applyUrl": "https://www.landed.jobs/jobs/2b4cdec2-f243-4b7d-b90c-a831a82e7aae?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A2b4cdec2-f243-4b7d-b90c-a831a82e7aae",
+    "location": "Palo Alto, CA",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "",
+    "skills": [],
+    "posted": "2026-11-18T22:37:55.857Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -6837,9 +7331,11 @@
     "companyDomain": "prometheus.ai",
     "role": "Member of Operations Staff",
     "applyUrl": "https://www.landed.jobs/jobs/f5cf5e53-af25-46f5-bc9a-14f5937e575a?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Af5cf5e53-af25-46f5-bc9a-14f5937e575a",
-    "location": "🌐 Remote (US)",
+    "location": "🌐 Remote (US, Switzerland, UK)",
     "locations": [
-      "San Francisco, CA"
+      "San Francisco, CA",
+      "Zürich, Switzerland",
+      "London, UK"
     ],
     "remote": "remote",
     "region": "remote",
@@ -6860,9 +7356,11 @@
     "companyDomain": "prometheus.ai",
     "role": "Member of Technical Staff",
     "applyUrl": "https://www.landed.jobs/jobs/574850c6-301f-45d6-90be-f0b4017124fa?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A574850c6-301f-45d6-90be-f0b4017124fa",
-    "location": "🌐 Remote (US)",
+    "location": "🌐 Remote (US, Switzerland, UK)",
     "locations": [
-      "San Francisco, CA"
+      "San Francisco, CA",
+      "Zürich, Switzerland",
+      "London, UK"
     ],
     "remote": "remote",
     "region": "remote",
@@ -6942,566 +7440,6 @@
       "Python"
     ],
     "posted": "2026-11-17T21:38:11.764Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:be5a3298-330d-4f5d-bee2-22dcd4b22433",
-    "companyId": "company_9b17386913a951a0109004329844f4fb",
-    "company": "Atoms",
-    "companyDomain": "atoms.co",
-    "role": "AI Researcher - New Grad (BS/MS)",
-    "applyUrl": "https://www.landed.jobs/jobs/be5a3298-330d-4f5d-bee2-22dcd4b22433?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Abe5a3298-330d-4f5d-bee2-22dcd4b22433",
-    "location": "San Francisco, CA · Mountain View, CA",
-    "locations": [
-      "San Francisco, CA",
-      "Mountain View, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "entry",
-    "skills": [
-      "PyTorch",
-      "fine-tuning",
-      "Python",
-      "C++",
-      "computer vision"
-    ],
-    "posted": "2026-11-17T20:08:12.000Z",
-    "companyTier": "C",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:f1db7afe-887b-4cb4-8a68-c0e29e69e70e",
-    "companyId": "company_9b17386913a951a0109004329844f4fb",
-    "company": "Atoms",
-    "companyDomain": "atoms.co",
-    "role": "AI Researcher - New Grad (BS/MS)",
-    "applyUrl": "https://www.landed.jobs/jobs/f1db7afe-887b-4cb4-8a68-c0e29e69e70e?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Af1db7afe-887b-4cb4-8a68-c0e29e69e70e",
-    "location": "San Francisco, CA · Mountain View, CA",
-    "locations": [
-      "San Francisco, CA",
-      "Mountain View, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "entry",
-    "skills": [
-      "PyTorch",
-      "fine-tuning",
-      "Python",
-      "C++",
-      "computer vision"
-    ],
-    "posted": "2026-11-17T20:08:10.000Z",
-    "companyTier": "C",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:66bc17a7-1e0b-42f9-a7a4-067b92b7a576",
-    "companyId": "company_9b17386913a951a0109004329844f4fb",
-    "company": "Atoms",
-    "companyDomain": "atoms.co",
-    "role": "AI Researcher - New Grad (PhD)",
-    "applyUrl": "https://www.landed.jobs/jobs/66bc17a7-1e0b-42f9-a7a4-067b92b7a576?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A66bc17a7-1e0b-42f9-a7a4-067b92b7a576",
-    "location": "San Francisco, CA · Mountain View, CA",
-    "locations": [
-      "San Francisco, CA",
-      "Mountain View, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "entry",
-    "skills": [
-      "PyTorch",
-      "distributed training"
-    ],
-    "posted": "2026-11-17T20:00:26.000Z",
-    "companyTier": "C",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:f95e98a1-1bfc-43e1-add5-84fd3d10a634",
-    "companyId": "company_a3cff799005066c2397908ab0cfacc80",
-    "company": "Basis Research Institute",
-    "companyDomain": "basis.ai",
-    "role": "Research Intern, Summer 2027",
-    "applyUrl": "https://www.landed.jobs/jobs/f95e98a1-1bfc-43e1-add5-84fd3d10a634?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Af95e98a1-1bfc-43e1-add5-84fd3d10a634",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "intern",
-    "skills": [
-      "computer vision"
-    ],
-    "posted": "2026-11-17T16:01:24.385Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:b4f68b10-37d5-45df-860a-9916a2563b3e",
-    "companyId": "company_5fd7336b68deb0018aec92865b0dcd8b",
-    "company": "LatchBio",
-    "companyDomain": "latch.bio",
-    "role": "Member of Technical Staff, Medicinal Chemistry",
-    "applyUrl": "https://www.landed.jobs/jobs/b4f68b10-37d5-45df-860a-9916a2563b3e?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Ab4f68b10-37d5-45df-860a-9916a2563b3e",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "staff",
-    "skills": [],
-    "posted": "2026-11-17T04:05:25.411Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:dbe95904-900f-49ba-9a9b-3c462f1e7b17",
-    "companyId": "company_5fd7336b68deb0018aec92865b0dcd8b",
-    "company": "LatchBio",
-    "companyDomain": "latch.bio",
-    "role": "Member of Technical Staff, Biostatistics & Trial Design",
-    "applyUrl": "https://www.landed.jobs/jobs/dbe95904-900f-49ba-9a9b-3c462f1e7b17?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Adbe95904-900f-49ba-9a9b-3c462f1e7b17",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "research_science",
-    "level": "staff",
-    "skills": [],
-    "posted": "2026-11-17T03:06:45.769Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:3b32254b-3996-462f-b493-30220f9a387c",
-    "companyId": "company_5fd7336b68deb0018aec92865b0dcd8b",
-    "company": "LatchBio",
-    "companyDomain": "latch.bio",
-    "role": "Member of Technical Staff, Clinical Development",
-    "applyUrl": "https://www.landed.jobs/jobs/3b32254b-3996-462f-b493-30220f9a387c?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A3b32254b-3996-462f-b493-30220f9a387c",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "research_science",
-    "level": "staff",
-    "skills": [],
-    "posted": "2026-11-17T03:06:27.174Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:a5584365-4b8d-4803-80f7-ff9cc20b28b9",
-    "companyId": "company_5fd7336b68deb0018aec92865b0dcd8b",
-    "company": "LatchBio",
-    "companyDomain": "latch.bio",
-    "role": "Member of Technical Staff, Experimental Biology & Assay Development",
-    "applyUrl": "https://www.landed.jobs/jobs/a5584365-4b8d-4803-80f7-ff9cc20b28b9?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Aa5584365-4b8d-4803-80f7-ff9cc20b28b9",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "staff",
-    "skills": [],
-    "posted": "2026-11-17T03:05:53.602Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:ffb749b4-b097-41c2-96bf-88381fb50ced",
-    "companyId": "company_5fd7336b68deb0018aec92865b0dcd8b",
-    "company": "LatchBio",
-    "companyDomain": "latch.bio",
-    "role": "Member of Technical Staff, Molecular Design",
-    "applyUrl": "https://www.landed.jobs/jobs/ffb749b4-b097-41c2-96bf-88381fb50ced?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Affb749b4-b097-41c2-96bf-88381fb50ced",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "research_science",
-    "level": "staff",
-    "skills": [],
-    "posted": "2026-11-17T03:05:29.174Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:7e71e3d6-0059-425f-b7ed-1b82259bdfd8",
-    "companyId": "company_66921760e145eaf1a6f90fb2404d01c5",
-    "company": "Centific",
-    "companyDomain": "centific.com",
-    "role": "AI Research Engineer: Vision AI / VLM / Physical AI",
-    "applyUrl": "https://www.landed.jobs/jobs/7e71e3d6-0059-425f-b7ed-1b82259bdfd8?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A7e71e3d6-0059-425f-b7ed-1b82259bdfd8",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "",
-    "skills": [
-      "LLMs",
-      "RAG",
-      "vector databases",
-      "Computer Vision"
-    ],
-    "posted": "2026-11-17T00:00:00.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:80f5f7ff-7c41-457a-bdf4-152e26c735d0",
-    "companyId": "company_cd7cafedd4cb92069ac10dd0948dfa63",
-    "company": "wrtn technologies",
-    "companyDomain": "wrtn.io",
-    "role": "Computational and Data Science Research Specialist 5",
-    "applyUrl": "https://www.landed.jobs/jobs/80f5f7ff-7c41-457a-bdf4-152e26c735d0?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A80f5f7ff-7c41-457a-bdf4-152e26c735d0",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "",
-    "skills": [
-      "Python",
-      "large language models"
-    ],
-    "posted": "2026-11-17T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:f6d1b441-3537-44ee-a210-70cf92cc8413",
-    "companyId": "company_6534ca3597bbc3418fd4063705617a40",
-    "company": "Toyota Research Institute",
-    "companyDomain": "tri.global",
-    "role": "Automated Driving Advanced Development Intern, Machine Learning Research (Cambridge)",
-    "applyUrl": "https://www.landed.jobs/jobs/f6d1b441-3537-44ee-a210-70cf92cc8413?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Af6d1b441-3537-44ee-a210-70cf92cc8413",
-    "location": "Cambridge, MA",
-    "locations": [
-      "Cambridge, MA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "research_science",
-    "level": "intern",
-    "skills": [
-      "distributed training"
-    ],
-    "posted": "2026-11-16T18:30:27.198Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:443e8271-7e42-452a-916c-ef7f6b1798f7",
-    "companyId": "company_a32bf434ef3cabfc77c522d03096d3a9",
-    "company": "Bosch",
-    "companyDomain": "bosch.com",
-    "role": "Research Intern: Multimodal Foundation Models for Healthcare",
-    "applyUrl": "https://www.landed.jobs/jobs/443e8271-7e42-452a-916c-ef7f6b1798f7?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A443e8271-7e42-452a-916c-ef7f6b1798f7",
-    "location": "Pittsburgh, PA",
-    "locations": [
-      "Pittsburgh, PA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "intern",
-    "skills": [
-      "Python",
-      "PyTorch",
-      "TensorFlow"
-    ],
-    "posted": "2026-11-16T15:29:09.642Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:25766038-e340-46c3-a40e-8f50f4a1b6be",
-    "companyId": "company_068513930fd0ce14faebc7cf95c8d39f",
-    "company": "Maxar",
-    "companyDomain": "maxar.com",
-    "role": "Principal R&D Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/25766038-e340-46c3-a40e-8f50f4a1b6be?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A25766038-e340-46c3-a40e-8f50f4a1b6be",
-    "location": "Westminster, CO",
-    "locations": [
-      "Westminster, CO"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "principal",
-    "skills": [
-      "go",
-      "LLMs",
-      "Computer vision",
-      "Python",
-      "PyTorch",
-      "TensorFlow",
-      "model evaluation",
-      "fine-tuning"
-    ],
-    "posted": "2026-11-16T00:00:00.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "$6.4B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:a57e29b9-ffbd-49dc-ba2f-6adbee17279b",
-    "companyId": "company_95f91deaf060fbd469a8033c0d98db79",
-    "company": "Aptura",
-    "companyDomain": "aptura.ai",
-    "role": "FP&A AI Research Contributor",
-    "applyUrl": "https://www.landed.jobs/jobs/a57e29b9-ffbd-49dc-ba2f-6adbee17279b?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Aa57e29b9-ffbd-49dc-ba2f-6adbee17279b",
-    "location": "🌐 Remote (Worldwide)",
-    "locations": [
-      "Global"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "mid",
-    "skills": [
-      "AI agents"
-    ],
-    "posted": "2026-11-15T15:58:43.898Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:ca61e49a-11a5-4b7a-a9fd-3638620c90af",
-    "companyId": "company_b846cd694fd47a49c21db90a027abc3f",
-    "company": "Architect Labs",
-    "companyDomain": "architectlabs.com",
-    "role": "Member of Technical Staff - Research Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/ca61e49a-11a5-4b7a-a9fd-3638620c90af?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Aca61e49a-11a5-4b7a-a9fd-3638620c90af",
-    "location": "Palo Alto, CA",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "staff",
-    "skills": [
-      "agentic systems"
-    ],
-    "posted": "2026-11-14T00:59:27.935Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Seed"
-    ]
-  },
-  {
-    "dedupeKey": "job:d0a44c57-3315-4ac6-aee3-d666d2766d3e",
-    "companyId": "company_28744a85cee2b3dd1a4d72765e073104",
-    "company": "Indigo Beam",
-    "companyDomain": "indigobeam.com",
-    "role": "Deep Learning Data Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/d0a44c57-3315-4ac6-aee3-d666d2766d3e?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Ad0a44c57-3315-4ac6-aee3-d666d2766d3e",
-    "location": "Houston, TX",
-    "locations": [
-      "Houston, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "mid",
-    "skills": [
-      "LLM",
-      "agentic workflows",
-      "PyTorch",
-      "AWS",
-      "Azure"
-    ],
-    "posted": "2026-11-14T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:6c2d9b4f-4901-4538-8c40-e914f434c163",
-    "companyId": "company_be9790cf4b44aa8b1b97b945cadf004f",
-    "company": "The Allen Institute for AI",
-    "companyDomain": "allenai.org",
-    "role": "Research Internship, AI for Neuroscience",
-    "applyUrl": "https://www.landed.jobs/jobs/6c2d9b4f-4901-4538-8c40-e914f434c163?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A6c2d9b4f-4901-4538-8c40-e914f434c163",
-    "location": "Seattle, WA",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "intern",
-    "skills": [
-      "agentic workflows"
-    ],
-    "posted": "2026-11-13T23:01:12.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:afdd97de-20b7-4ccf-aea0-84a55c840bb3",
-    "companyId": "company_31c607517c706bbe4fca790599ffd821",
-    "company": "Cambridge Boston Alignment Initiative",
-    "companyDomain": "cbai.ai",
-    "role": "Research Manager, AI Safety",
-    "applyUrl": "https://www.landed.jobs/jobs/afdd97de-20b7-4ccf-aea0-84a55c840bb3?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Aafdd97de-20b7-4ccf-aea0-84a55c840bb3",
-    "location": "Cambridge, MA",
-    "locations": [
-      "Cambridge, MA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "",
-    "skills": [],
-    "posted": "2026-11-13T21:37:58.835Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:c7a5625b-5f50-4c51-b376-e6a396d9f174",
-    "companyId": "company_31c607517c706bbe4fca790599ffd821",
-    "company": "Cambridge Boston Alignment Initiative",
-    "companyDomain": "cbai.ai",
-    "role": "Research Manager, AIxBio",
-    "applyUrl": "https://www.landed.jobs/jobs/c7a5625b-5f50-4c51-b376-e6a396d9f174?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Ac7a5625b-5f50-4c51-b376-e6a396d9f174",
-    "location": "Cambridge, MA",
-    "locations": [
-      "Cambridge, MA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "",
-    "skills": [],
-    "posted": "2026-11-13T21:37:14.414Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:7b50ecee-3094-4c83-8296-182ea9c6cf3d",
-    "companyId": "company_d14d666888e924659321705568d2c0ca",
-    "company": "Kinetic Systems",
-    "companyDomain": "kineticsystems.ai",
-    "role": "Clinical AI Research Fellowship",
-    "applyUrl": "https://www.landed.jobs/jobs/7b50ecee-3094-4c83-8296-182ea9c6cf3d?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A7b50ecee-3094-4c83-8296-182ea9c6cf3d",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "research_science",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-11-13T18:50:16.117Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:93b4eb53-0eb0-4569-8df9-3185ae10ebe7",
-    "companyId": "company_199cb0d0875a050807ec61812dadde62",
-    "company": "Minitab",
-    "companyDomain": "minitab.com",
-    "role": "Research & Design Intern",
-    "applyUrl": "https://www.landed.jobs/jobs/93b4eb53-0eb0-4569-8df9-3185ae10ebe7?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A93b4eb53-0eb0-4569-8df9-3185ae10ebe7",
-    "location": "State College, PA",
-    "locations": [
-      "State College, PA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "intern",
-    "skills": [
-      "Python",
-      "C++"
-    ],
-    "posted": "2026-11-13T14:13:08.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:07e27a6f-d9a6-4938-8cdc-8979a97f18b3",
-    "companyId": "company_2555be794c0aaa17eb41c64ac061ee5b",
-    "company": "University of Nevada, Reno",
-    "companyDomain": "unr.edu",
-    "role": "Postdoctoral Scholar, Machine Learning for Manufacturing and Engineering Design",
-    "applyUrl": "https://www.landed.jobs/jobs/07e27a6f-d9a6-4938-8cdc-8979a97f18b3?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3A07e27a6f-d9a6-4938-8cdc-8979a97f18b3",
-    "location": "Reno, NV",
-    "locations": [
-      "Reno, NV"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "",
-    "skills": [
-      "go"
-    ],
-    "posted": "2026-11-13T00:00:00.000Z",
-    "companyTier": "C",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:af839567-75e3-4b61-81af-058d318a22a8",
-    "companyId": "company_c4da2648ebe410efa3fd1358f15cc1e4",
-    "company": "Stack AV",
-    "companyDomain": "stackav.com",
-    "role": "Research Intern (PhD), Autonomy",
-    "applyUrl": "https://www.landed.jobs/jobs/af839567-75e3-4b61-81af-058d318a22a8?utm_source=github&utm_medium=referral&utm_campaign=github-applied-scientist-and-research-engineer-jobs&utm_content=job%3Aaf839567-75e3-4b61-81af-058d318a22a8",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Pittsburgh, PA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "research_science",
-    "level": "intern",
-    "skills": [
-      "Python",
-      "C++",
-      "PyTorch"
-    ],
-    "posted": "2026-11-12T18:22:23.000Z",
     "companyTier": "U",
     "companyBadges": []
   }
